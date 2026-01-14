@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Localhost Echo</title>
+  <style>
+    body {
+      width: 350px;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+    }
+    
+    h1 {
+      font-size: 18px;
+      margin: 0 0 20px 0;
+      color: #333;
+    }
+    
+    .input-group {
+      margin-bottom: 15px;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: #555;
+      font-size: 14px;
+    }
+    
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+    
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    
+    button:hover {
+      background: #45a049;
+    }
+    
+    button:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+    
+    #response {
+      margin-top: 20px;
+      padding: 15px;
+      background: white;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+      min-height: 60px;
+      display: none;
+    }
+    
+    #response.show {
+      display: block;
+    }
+    
+    .response-label {
+      font-weight: bold;
+      color: #555;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    
+    .response-content {
+      color: #333;
+      word-wrap: break-word;
+      font-size: 13px;
+    }
+    
+    .error {
+      color: #d32f2f;
+    }
+    
+    .success {
+      color: #388e3c;
+    }
+  </style>
+</head>
+<body>
+  <h1>Localhost Echo Extension</h1>
+  
+  <div class="input-group">
+    <label for="messageInput">Enter your message:</label>
+    <input type="text" id="messageInput" placeholder="Type a message...">
+  </div>
+  
+  <button id="sendButton">Send to Server</button>
+  
+  <div id="response">
+    <div class="response-label">Response:</div>
+    <div class="response-content" id="responseContent"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
